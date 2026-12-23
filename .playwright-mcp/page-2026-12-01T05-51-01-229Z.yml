@@ -1,0 +1,88 @@
+- generic [ref=e4]:
+  - img "Leaf"
+  - img "Leaf"
+  - img "Baramati Agro Logo" [ref=e5]
+  - generic [ref=e6]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e13]:
+          - textbox "Employee Code" [ref=e14]:
+            - /placeholder: " "
+          - generic [ref=e15]: Employee Code
+        - generic [ref=e20]:
+          - textbox "Password" [ref=e21]:
+            - /placeholder: ············
+          - generic [ref=e22]: Password
+          - button [ref=e23] [cursor=pointer]
+        - button "Forgot password?" [ref=e30] [cursor=pointer]
+      - button "Sign In" [ref=e32] [cursor=pointer]
+      - generic [ref=e33]:
+        - text: Visit Our Site
+        - link "www.baramatiagro.com" [ref=e34] [cursor=pointer]:
+          - /url: https://baramatiagro.com/
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - img "slider image" [ref=e38]
+        - img "slider image" [ref=e40]
+        - img "slider image" [ref=e42]
+        - img "slider image" [ref=e44]
+        - img "slider image" [ref=e46]
+        - img "slider image" [ref=e48]
+        - img "slider image" [ref=e50]
+        - img "slider image" [ref=e52]
+        - img "slider image" [ref=e54]
+        - img "slider image" [ref=e56]
+        - img "slider image" [ref=e58]
+        - img "slider image" [ref=e60]
+        - img "slider image" [ref=e62]
+      - generic [ref=e63]:
+        - generic [ref=e64] [cursor=pointer]
+        - generic [ref=e65] [cursor=pointer]
+        - generic [ref=e66] [cursor=pointer]
+        - generic [ref=e67] [cursor=pointer]
+        - generic [ref=e68] [cursor=pointer]
+        - generic [ref=e69] [cursor=pointer]
+        - generic [ref=e70] [cursor=pointer]
+        - generic [ref=e71] [cursor=pointer]
+        - generic [ref=e72] [cursor=pointer]
+        - generic [ref=e73] [cursor=pointer]
+        - generic [ref=e74] [cursor=pointer]
+        - generic [ref=e75] [cursor=pointer]
+        - generic [ref=e76] [cursor=pointer]
+  - generic [ref=e78]:
+    - img "logo" [ref=e79]
+    - img "logo" [ref=e80]
+    - img "logo" [ref=e81]
+    - img "logo" [ref=e82]
+    - img "logo" [ref=e83]
+    - img "logo" [ref=e84]
+    - img "logo" [ref=e85]
+    - img "logo" [ref=e86]
+    - img "logo" [ref=e87]
+    - img "logo" [ref=e88]
+    - img "logo" [ref=e89]
+    - img "logo" [ref=e90]
+    - img "logo" [ref=e91]
+    - img "logo" [ref=e92]
+    - img "logo" [ref=e93]
+    - img "logo" [ref=e94]
+    - img "logo" [ref=e95]
+    - img "logo" [ref=e96]
+    - img "logo" [ref=e97]
+    - img "logo" [ref=e98]
+    - img "logo" [ref=e99]
+    - img "logo" [ref=e100]
+    - img "logo" [ref=e101]
+    - img "logo" [ref=e102]
+    - img "logo" [ref=e103]
+    - img "logo" [ref=e104]
+    - img "logo" [ref=e105]
+    - img "logo" [ref=e106]
+    - img "logo" [ref=e107]
+    - img "logo" [ref=e108]
+  - generic [ref=e111]:
+    - generic [ref=e112]: © copyright 2026, All rights reserved with Baramati Agro Limited, Pimpali
+    - generic [ref=e113]:
+      - text: Developed By
+      - link "Raintree Computing Pvt. Ltd." [ref=e114] [cursor=pointer]:
+        - /url: https://raintreecomputing.com/

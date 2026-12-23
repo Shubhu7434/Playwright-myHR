@@ -1,0 +1,18 @@
+{
+  "name": "myhr-web-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser automation tests for the MyHR web project",
+  "scripts": {
+    "test": "playwright test",
+    "test:home": "playwright test tests/Home",
+    "test:leave": "playwright test tests/Home/LeaveRequest.spec.js",
+    "test:profile": "playwright test tests/Home/MyProfile.spec.js",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
